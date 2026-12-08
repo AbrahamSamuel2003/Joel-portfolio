@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/joseph-joel-portfolio1.html" }
+  ]
+}

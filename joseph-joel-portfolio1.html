@@ -178,7 +178,7 @@ nav a{padding:8px 14px;border-radius:99px}nav a:hover{background:var(--orange);c
   var num=pre.querySelector('.pnum'),started=false;
   function start(){
     if(started)return;started=true;
-    pre.classList.add('go');
+    requestAnimationFrame(function(){requestAnimationFrame(function(){pre.classList.add('go')})});
     var t0=performance.now();
     (function count(t){var p=Math.min(1,Math.max(0,(t-t0)/1900));num.textContent=Math.round(p*100)+'%';if(p<1)requestAnimationFrame(count)})(t0);
     setTimeout(function(){pre.classList.add('out')},2100);
